@@ -37,7 +37,15 @@ System.out.printf("Meu nome = %.2s%n", meuNome);
 System.out.printf("Primeira letra = %C", gremio);
 ```
 
+## ✅ Método print()
 
+o metodo **system.out.print()** gera uma string de texto, porem diferentemente do metodo println(), não cria uma nova linha abaixo da atual, deixando o cursor da mesma linha onde a string foi impressa. 
+
+**exemplo..**
+```
+system.aut.print("o inter vai sair campeão.")
+system.out.print ("e o gremio nao, lixo");
+```
 
 
 
